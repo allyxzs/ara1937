@@ -1,0 +1,33 @@
+{
+  "budget": 80,
+  "offers": [
+    {
+      "product": "Rice",
+      "brand": "A",
+      "price": 24.9,
+      "amount": 5,
+      "unit": "kg"
+    },
+    {
+      "product": "Rice",
+      "brand": "B",
+      "price": 5.9,
+      "amount": 1,
+      "unit": "kg"
+    },
+    {
+      "product": "Coffee",
+      "brand": "A",
+      "price": 18.9,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "product": "Coffee",
+      "brand": "B",
+      "price": 10.5,
+      "amount": 250,
+      "unit": "g"
+    }
+  ]
+}
